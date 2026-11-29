@@ -6,6 +6,9 @@ Convert a validated civil date into an ordinal, weekday and comparable day numbe
 
 Month lengths and century leap rules affect both date validation and weekday calculations. Resolve both from the same Gregorian day number. [Python, proleptic Gregorian calendar](https://docs.python.org/3/library/calendar.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-robin](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-robin.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-robin)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-robin** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-robin-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/robin#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-robin-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-robin-starter-0.1.0.zip)
