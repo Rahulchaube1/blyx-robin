@@ -1,0 +1,30 @@
+use std::cli;
+use std::text;
+use std::buffer;
+use robin;
+
+pub fn robin_batch_header() -> str { "year\tmonth\tday" }
+
+// A leading zero marks success. Nonzero status identifies a recoverable input problem.
+pub fn robin_batch_record(row: str) -> vector {
+    let fields = text_split(row, "\t");
+    if args_len(fields) != 3 { return [-1]; }
+    let raw_year = text_trim(args_at(fields, 0));
+    if !text_is_number(raw_year) { return [1]; }
+    let year = text_number(raw_year);
+    let raw_month = text_trim(args_at(fields, 1));
+    if !text_is_number(raw_month) { return [2]; }
+    let month = text_number(raw_month);
+    let raw_day = text_trim(args_at(fields, 2));
+    if !text_is_number(raw_day) { return [3]; }
+    let day = text_number(raw_day);
+    let result = robin_date(year, month, day);
+    if len(result) == 0 { return [-2]; }
+    let mut receipt = buffer_fill(len(result) + 1, 0.0);
+    let mut i = 0;
+    while i < len(result) {
+        receipt = buffer_set(receipt, i + 1, at(result, i));
+        i += 1;
+    }
+    receipt
+}

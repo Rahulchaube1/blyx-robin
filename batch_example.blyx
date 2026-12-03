@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(robin_batch_header());
+    println!(robin_batch_record("1970.0\t1.0\t1.0"));
+    println!(robin_batch_record("1.0\t1.0\t1.0"));
+}
